@@ -1,0 +1,23 @@
+Little Lizard
+
+A local chat pet plugin for Cindy. It is not an official Cindy plugin and is not
+endorsed by X.D. Network Inc.
+
+This product includes software derived from "Cindy Pet" 0.4.0
+(https://github.com/makecindy/cindy-official-plugins, directory cindy-pet,
+commit ceead535e401747d32ed258d2eeb190331e64799):
+
+  Cindy Official Plugins
+  Copyright 2026 心动网络股份有限公司 (X.D. Network Inc.)
+  This product includes software developed by 心动网络股份有限公司 (X.D. Network Inc.).
+  Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Taken from Cindy Pet and modified: the WebGL drawing pipeline, the spring and
+clip animation engine, shared cat clips, drag/drop and landing behaviour,
+composer-pet messaging, and the storage message format.
+
+Made for Little Lizard: the lizard's head, eyes, body proportions, spike, tail,
+poses and colours; the skin, eye and mouth shader; the tongue, tail and separate
+eye movements; the right-click tricks; the outfit page; the icon; all texts.
+
+The plugin includes no Cindy Pet artwork (cat, dog, icon).

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 3,
+  "id": "little-lizard",
+  "name": "Little Lizard",
+  "icon": "assets/icon.png",
+  "version": "1.0.1",
+  "minCindyVersion": "0.1.184",
+  "description": "A big-eyed little lizard that sits on the chat composer, reacts to you and to running tasks, and can be dressed up and named.",
+  "entry": "main.js",
+  "settingsHtml": "settings.html",
+  "whenToUse": "Use when a user wants the lizard as chat pet, or wants to change its colour, pattern, collar or name.",
+  "releaseNotes": "小蜥蜴的背和尾巴换成了顺滑的线条，头后的小棘刺保留。动作、颜色、配饰和已保存的名字都不变。",
+  "mcpApps": {
+    "ui": {
+      "resources": [
+        { "uri": "ui://little-lizard/lizard", "file": "pet.html" },
+        { "uri": "ui://little-lizard/wardrobe", "file": "wardrobe.html" }
+      ],
+      "tools": { "lizard_profile": { "visibility": ["app"] } }
+    },
+    "host": {
+      "views": [
+        { "id": "lizard", "title": "小蜥蜴", "resourceUri": "ui://little-lizard/lizard", "scope": "global" },
+        { "id": "wardrobe", "title": "小蜥蜴", "resourceUri": "ui://little-lizard/wardrobe", "scope": "global" }
+      ],
+      "composerPet": {
+        "view": "lizard",
+        "width": 88,
+        "height": 84,
+        "overhang": 24,
+        "hitArea": [
+          { "x": 26, "y": 32 },
+          { "x": 48, "y": 32 },
+          { "x": 52, "y": 37 },
+          { "x": 53, "y": 45 },
+          { "x": 60, "y": 43 },
+          { "x": 66, "y": 47 },
+          { "x": 66, "y": 54 },
+          { "x": 61, "y": 60 },
+          { "x": 27, "y": 60 },
+          { "x": 31, "y": 48 },
+          { "x": 24, "y": 43 },
+          { "x": 23, "y": 36 }
+        ],
+        "menu": [
+          { "id": "tongue", "title": "吐舌头" },
+          { "id": "unroll", "title": "甩尾巴" },
+          { "id": "wander", "title": "两只眼各看各的" },
+          { "id": "nap", "title": "睡一会儿" },
+          { "id": "wardrobe", "title": "装扮和取名" }
+        ]
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "lizard_profile",
+      "description": "Read or save this lizard's look, name, landing spot and the date of its last morning stretch. For the plugin's own pages.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": { "enum": ["get", "update", "land", "morning"] },
+          "ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+          "at": { "type": "integer", "minimum": 1 },
+          "patch": {
+            "type": "object",
+            "properties": {
+              "nickname": { "type": "string", "maxLength": 24 },
+              "skin": { "enum": ["sage", "reef", "coral", "berry", "lemon", "night"] },
+              "pattern": { "enum": ["plain", "spots", "stripes"] },
+              "collar": { "enum": ["none", "bell", "bow", "scarf"] }
+            },
+            "additionalProperties": false
+          }
+        },
+        "required": ["operation"],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json",
+    "ja": "locales/ja.json",
+    "ko": "locales/ko.json"
+  }
+}

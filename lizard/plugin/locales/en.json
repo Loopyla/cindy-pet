@@ -1,0 +1,10 @@
+{
+  "name": "Little Lizard",
+  "description": "A big-eyed little lizard that sits on the chat composer, reacts to you and to running tasks, and can be dressed up and named.",
+  "whenToUse": "Use when a user wants the lizard as chat pet, or wants to change its colour, pattern, collar or name.",
+  "tools": {
+    "lizard_profile": {
+      "description": "Read or save this lizard's look, name, landing spot and the date of its last morning stretch. For the plugin's own pages."
+    }
+  }
+}
